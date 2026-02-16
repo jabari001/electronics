@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ElecroTech Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section  id="hero">
+    <h1>The Future is in your hands</h1>
+    <p>Smart gadgets. Next-gen devices. Seamless Experince</p>
+    <button>Explore Now</button>
+  </section>
+
+  <!--Feature products-->
+  <section id="featured-products">
+    <h2>Tech that you'll Actually use</h2>
+   
+    <div class="product-grid">
+      <div class="product-card">
+     <img src="images/laptop.jpg" alt="a laptop">
+
+     <p>Product 1</p>
+      <p>KES 30,000</p>
+      </div>
+      <div class="product-card">
+     <img src="images/samsung.jpg" alt="mobile phone">
+
+     <p>Product 2</p>
+      <p>KES 18,000</p>
+      </div>
+      <div class="product-card">
+     <img src="images/smartwatch.jpg" alt="smartwatch">
+
+     <p>Product 3</p>
+      <p>KES 4,999</p>
+      </div>
+      <div class="product-card">
+     <img src="images/tv.jpg" alt="television">
+
+     <p>Product 4</p>
+      <p>KES 45,000</p>
+      </div>
+      </div>
+  </section>
+  <!--Brand promises-->
+  <section>
+    <h2>Why Choose Us</h2>
+    <div class="brand-promise">
+      <div class="promise-card">
+        <h3>Fast Shipping</h3>
+        <p>On all orders country wide</p>
+      </div>
+      <div class="promise-card">
+        <h3> Warranty & 24/7 Support</h3>
+        <p>We're here to help anytime</p>
+      </div>
+      <div class="promise-card">
+        <h3>Sustainable & Modern</h3>
+        <p>Eco-friendly materials and designs</p>
+      </div>
+  </section>
+
+
+  <!--interactive slider-->
+ <section id="device-slider">
+  <h2>Pick Your Device</h2>
+
+  <div class="slider">
+    <div class="device">
+      <h3>Laptop</h3>
+      <p>Powerful performance. Lightweight design.</p>
+     
+    </div>
+     <div class="device">
+      <h3>Smartphone</h3>
+      <p>All day battery. Ultra-fast</p>
+      
+    </div>
+    <div class="device">
+      <h3>Smartwatch</h3>
+      <p>Track your health and stay connected.</p>
+      
+    </div>
+    <div class="device">
+      <h3>Television</h3>
+      <p>Ultra HD. Smart features.</p>
+      
+    </div>
+  </div>
+</section>
+
+  <!--testimonial section-->
+
+  <section id="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial">"Best smart home setup I’ve ever had!" – Jane D.</div>
+    <div class="testimonial">"Reliable, sleek, and modern." – Mark T.</div>
+  </section>
+
+  <!--CTA-->
+  <section id="cta">
+    <h2>Ready to Upgrade Your Tech?</h2>
+    <button>Shop Now</button>
+  </section>
+  <!--footer-->
+  <footer>
+    &copy; 2026 TechStore. All rights reserved.
+  </footer>
+
+  <script>
+  const elements = document.querySelectorAll(
+    '#hero h1, #hero p, #featured-products h2, .product-card, #brand-promise h2, .card, #device-slider h2, .device, #testimonials h2, .testimonial, #cta h2, #cta button'
+  );
+
+  const revealOnScroll = () => {
+    const trigger = window.innerHeight * 0.85;
+    elements.forEach(el => {
+      const top = el.getBoundingClientRect().top;
+      if (top < trigger) {
+        el.classList.add('reveal');
+      }
+    });
+  };
+
+  window.addEventListener('scroll', revealOnScroll);
+  window.addEventListener('load', revealOnScroll);
+</script>
+
+</body>
+</html>
